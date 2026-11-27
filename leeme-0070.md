@@ -25,6 +25,7 @@ u3-act7-ml-0070/
 7. **Gráfica:** Se generó la visualización comparando entrenamiento, prueba, línea de regresión y nueva predicción.
 
 ## 3. Resultados Obtenidos en Consola
+![alt text](image-1.png)
 ```text
 Primeros 5 registros:
 
